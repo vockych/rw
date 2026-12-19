@@ -6,8 +6,8 @@ map $http_upgrade $connection_upgrade {
 server {
     listen ${PORT};
 
-    location /rain {
-        proxy_pass http://168.222.247.129:2099;
+    location / {
+        proxy_pass http://5.199.139.44:4444;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
